@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+    background: #fdfcff;
+    color: #222;
+    overflow-x: hidden;
+    transition: .4s ease;
+}
+
+/* ✨ Noise Overlay */
+.noise {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    background-image: url('https://grainy-gradients.vercel.app/noise.svg');
+    opacity: .15;
+    z-index: 99;
+}
+
+/* ✨ Glassmorphism */
+.glass {
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 20px;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    z-index: 10;
+}
+
+nav .logo {
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: 500;
+    opacity: .8;
+}
+
+#themeToggle {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    padding: 150px 40px 0 40px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 54px;
+    font-weight: 700;
+}
+
+.hero span {
+    background: linear-gradient(120deg, #8a7cff, #ff9ce6);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    opacity: .6;
+    margin-top: 10px;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 14px 34px;
+    background: linear-gradient(120deg, #8a7cff, #ff9ce6);
+    color: white;
+    border-radius: 18px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* SECTION */
+section {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* PROJECTS */
+.project-grid {
+    margin-top: 30px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+    padding: 45px 30px;
+    border-radius: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px;
+    opacity: .7;
+}
+
+/* 🌙 DARK MODE aesthetic */
+body.dark {
+    background: #131215;
+    color: #ffffff;
+}
+
+body.dark .glass {
+    background: rgba(30,30,30,0.4);
+    border-color: rgba(255,255,255,0.15);
+}
+
+body.dark .btn {
+    background: linear-gradient(120deg, #b48cff, #ff7cd4);
+}
